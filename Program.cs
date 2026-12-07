@@ -16,8 +16,8 @@ builder.Services.AddSwaggerGen(c=>
 {
     c.SwaggerDoc("v1", new OpenApiInfo
     {
-        Title = "PizzaStore API",
-         Description = "Making the Pizzas you love",
+        Title = "Car API",
+         Description = "Car brands, models and specifications API",
          Version = "v1"
     });
 });
@@ -30,7 +30,7 @@ if (app.Environment.IsDevelopment())
    app.UseSwagger();
    app.UseSwaggerUI(c =>
    {
-      c.SwaggerEndpoint("/swagger/v1/swagger.json", "PizzaStore API V1");
+      c.SwaggerEndpoint("/swagger/v1/swagger.json", "Car API V1");
    });
 }
 
